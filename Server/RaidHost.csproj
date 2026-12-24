@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Assets/Combat/RaidProtocol.cs" Link="RaidProtocol.cs" />
+    <Compile Include="../Assets/Combat/SiegeState.cs" Link="SiegeState.cs" />
+    <Compile Include="../Assets/Combat/BattleGrid.cs" Link="BattleGrid.cs" />
+    <Compile Include="../Assets/Combat/CombatMessages.cs" Link="CombatMessages.cs" />
+  </ItemGroup>
+</Project>
